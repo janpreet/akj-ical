@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:4647@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20261220T080000Z
 DTEND:20261227T090000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Various Gurudwara Saahebs Across t
@@ -36,19 +36,8 @@ DESCRIPTION:In loving memory of Maataa Gujar Kaur Jee, Chaar Saahebzaade an
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDY0Nw==
 END:VEVENT
 BEGIN:VEVENT
-UID:4690@akj.org
-DTSTAMP:20261224T063048Z
-DTSTART:20261220T000000Z
-DTEND:20261223T210000Z
-SUMMARY:Annual Akhand Keertan Smaagam at Gurudwara Sri Katalgarh Sahib\, Ch
- amkaor Sahib
-LOCATION:Gurudwara Sri Katalgarh Sahib  Chamkaor Sahib\, ChamkaurSahib (PB)
-DESCRIPTION:Local start: 2026-12-20 05:30 AM Asia/Kolkata
-URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDY5MA==
-END:VEVENT
-BEGIN:VEVENT
 UID:4691@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20261223T000000Z
 DTEND:20261228T000000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Gurdwara Joitysaroop Sahib\,
@@ -62,7 +51,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDY5MQ==
 END:VEVENT
 BEGIN:VEVENT
 UID:4529@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20261226T080000Z
 DTEND:20261226T140000Z
 SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
@@ -73,7 +62,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDUyOQ==
 END:VEVENT
 BEGIN:VEVENT
 UID:4721@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20261227T030000Z
 DTEND:20261227T234500Z
 SUMMARY:Raensabaayee Keertan at Gurdwara Sahib Walnut
@@ -83,7 +72,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyMQ==
 END:VEVENT
 BEGIN:VEVENT
 UID:4582@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20261230T100000Z
 DTEND:20270101T150000Z
 SUMMARY:Sree Akhand Paatth Saaheb at Toronto Sikh Education Center
@@ -94,7 +83,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDU4Mg==
 END:VEVENT
 BEGIN:VEVENT
 UID:4704@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20261231T120000Z
 DTEND:20270103T120000Z
 SUMMARY:Akhand Keertan Smaagam at Manteca
@@ -105,7 +94,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcwNA==
 END:VEVENT
 BEGIN:VEVENT
 UID:4702@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270101T000000Z
 DTEND:20270101T053000Z
 SUMMARY:Akhand Keertan at Residence Bhai Damanjit Singh Jee
@@ -115,7 +104,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcwMg==
 END:VEVENT
 BEGIN:VEVENT
 UID:4693@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270101T203000Z
 DTEND:20270105T233000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Gurudwara Sri Guru Singh Sabha\, M
@@ -127,7 +116,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDY5Mw==
 END:VEVENT
 BEGIN:VEVENT
 UID:4528@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270102T080000Z
 DTEND:20270102T140000Z
 SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
@@ -138,7 +127,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDUyOA==
 END:VEVENT
 BEGIN:VEVENT
 UID:4689@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270102T110000Z
 DTEND:20270102T160000Z
 SUMMARY:Sree Sehaj Paatth Saaheb and Akhand Keertan at Residence of Bhai Ja
@@ -149,7 +138,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDY4OQ==
 END:VEVENT
 BEGIN:VEVENT
 UID:4527@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270109T080000Z
 DTEND:20270109T140000Z
 SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
@@ -160,7 +149,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDUyNw==
 END:VEVENT
 BEGIN:VEVENT
 UID:4692@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270110T000000Z
 DTEND:20270110T060000Z
 SUMMARY:Raensabaayee Keertan at Gurdwara Sahib Sikh Cultural Society
@@ -170,7 +159,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDY5Mg==
 END:VEVENT
 BEGIN:VEVENT
 UID:4526@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270116T080000Z
 DTEND:20270116T140000Z
 SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
@@ -181,7 +170,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDUyNg==
 END:VEVENT
 BEGIN:VEVENT
 UID:4709@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270117T000000Z
 DTEND:20270117T080000Z
 SUMMARY:Raensabaayee Keertan at Gurdwara Ontario Khalsa Darbar Dixie Road (
@@ -192,7 +181,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcwOQ==
 END:VEVENT
 BEGIN:VEVENT
 UID:4525@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270123T080000Z
 DTEND:20270123T140000Z
 SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
@@ -203,7 +192,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDUyNQ==
 END:VEVENT
 BEGIN:VEVENT
 UID:4716@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270127T133000Z
 DTEND:20270130T223000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Guru Teg Bahadur Nagar\, Mumbai
@@ -214,7 +203,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcxNg==
 END:VEVENT
 BEGIN:VEVENT
 UID:4524@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270130T080000Z
 DTEND:20270130T140000Z
 SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
@@ -224,8 +213,20 @@ DESCRIPTION:Local start: 2027-01-30 03:00 AM America/Toronto
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDUyNA==
 END:VEVENT
 BEGIN:VEVENT
+UID:4722@akj.org
+DTSTAMP:20261226T062855Z
+DTSTART:20270130T190000Z
+DTEND:20270131T040000Z
+SUMMARY:Raensabaayee Keertan at Siri Guru Singh Sabha Gurdwara Nottingham
+LOCATION:26 Nottingham Rd  New Basford  Nottingham NG7 7AE\, Nottingham (Ea
+ st Midlands)
+DESCRIPTION:Contact Bhai Malkiat Singh @ +44 7419 842696 for more details.\
+ n\nLocal start: 2027-01-30 07:00 PM Europe/London
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyMg==
+END:VEVENT
+BEGIN:VEVENT
 UID:4523@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270206T080000Z
 DTEND:20270206T140000Z
 SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
@@ -236,7 +237,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDUyMw==
 END:VEVENT
 BEGIN:VEVENT
 UID:4708@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270220T080000Z
 DTEND:20270220T140000Z
 SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
@@ -247,8 +248,20 @@ DESCRIPTION:Seva by: Bhai Talwinder Singh Jee\n\nLocal start: 2027-02-20 03
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcwOA==
 END:VEVENT
 BEGIN:VEVENT
+UID:4723@akj.org
+DTSTAMP:20261226T062855Z
+DTSTART:20270220T190000Z
+DTEND:20270221T040000Z
+SUMMARY:Raensabaayee Keertan at Gurdwara Bebe Nanaki Ji
+LOCATION:189 Rookery Rd  Handsworth  Birmingham B21 9PX\, Birmingham (West 
+ Midlands)
+DESCRIPTION:Contact BhaiJaskeerat Singh @ +44 7722 732544for more details.\
+ n\nLocal start: 2027-02-20 07:00 PM Europe/London
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyMw==
+END:VEVENT
+BEGIN:VEVENT
 UID:4719@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270220T133000Z
 DTEND:20270220T223000Z
 SUMMARY:Raensabaayee Keertan at Gurudwara Singh Sabha\, Main Bazar\, Mansa
@@ -258,7 +271,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcxOQ==
 END:VEVENT
 BEGIN:VEVENT
 UID:4720@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270305T013000Z
 DTEND:20270306T223000Z
 SUMMARY:Akhand Keertan Smaagam at Gurudwara Sri Paonta Sahib
@@ -267,8 +280,20 @@ DESCRIPTION:Local start: 2027-03-05 07:00 AM Asia/Kolkata
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyMA==
 END:VEVENT
 BEGIN:VEVENT
+UID:4724@akj.org
+DTSTAMP:20261226T062855Z
+DTSTART:20270322T030000Z
+DTEND:20270329T030000Z
+SUMMARY:Annual Akhand Keertan Smaagam at Sri Guru Singh Sabha Gurdwara
+LOCATION:Sri Guru Singh Sabha Gurdwara  Princes St  Pear Tree  Derby DE23 8
+ NT\, Derby (East Midlands)
+DESCRIPTION:Details to follow...\n\nContact Bhai Satnam Singh @ +44 7852 25
+ 2462 for more details.\n\nLocal start: 2027-03-22 03:00 AM Europe/London
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyNA==
+END:VEVENT
+BEGIN:VEVENT
 UID:4713@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270323T133000Z
 DTEND:20270327T223000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Various Gurwara Sahib in Moga
@@ -278,8 +303,20 @@ DESCRIPTION:Detail to follow...\n\nLocal start: 2027-03-23 07:00 PM Asia/Ko
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcxMw==
 END:VEVENT
 BEGIN:VEVENT
+UID:4725@akj.org
+DTSTAMP:20261226T062855Z
+DTSTART:20270401T020000Z
+DTEND:20270404T030000Z
+SUMMARY:Annual Akhand Keertan Smaagam at Guru Nanak Gurdwara Camberley
+LOCATION:Guru Nanak Gurdwara Camberley  276 London Road  Camberley  Surrey 
+ GU15 3JP\, Camberley (South East England)
+DESCRIPTION:Details to follow...\n\nContact Bhai Ishver Singh @ +44 7562 61
+ 0466 for more details.\n\nLocal start: 2027-04-01 03:00 AM Europe/London
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyNQ==
+END:VEVENT
+BEGIN:VEVENT
 UID:4710@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270417T230000Z
 DTEND:20270418T070000Z
 SUMMARY:Raensabaayee Keertan at Gurdwara Ontario Khalsa Darbar Dixie Road (
@@ -290,7 +327,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcxMA==
 END:VEVENT
 BEGIN:VEVENT
 UID:4707@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270424T140000Z
 DTEND:20270425T220000Z
 SUMMARY:Miscellaneous at 13230 Centreville Creek Rd\, Caledon\, ON
@@ -303,8 +340,20 @@ DESCRIPTION:\n\nSaturday, April 24\n\nSpecial Childrens Program 10:00 AM &n
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcwNw==
 END:VEVENT
 BEGIN:VEVENT
+UID:4726@akj.org
+DTSTAMP:20261226T062855Z
+DTSTART:20270429T020000Z
+DTEND:20270502T030000Z
+SUMMARY:Annual Akhand Keertan Smaagam at Gurdwara Sahib
+LOCATION:Gurdwara Sahib  2 Sri Guru Ramdas Way  Hamilton  Leicester LE5 1GB
+ \, Leicester (East Midlands)
+DESCRIPTION:Details to follow...\n\nContact Bhai Randhir Singh @ +44 7890 4
+ 00284 for more details.\n\nLocal start: 2027-04-29 03:00 AM Europe/London
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyNg==
+END:VEVENT
+BEGIN:VEVENT
 UID:4711@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270522T230000Z
 DTEND:20270523T070000Z
 SUMMARY:Raensabaayee Keertan at Gurdwara Ontario Khalsa Darbar Dixie Road (
@@ -315,7 +364,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcxMQ==
 END:VEVENT
 BEGIN:VEVENT
 UID:4631@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270602T080000Z
 DTEND:20270606T080000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Various Gurdwaras
@@ -325,7 +374,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDYzMQ==
 END:VEVENT
 BEGIN:VEVENT
 UID:4705@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270611T120000Z
 DTEND:20270613T100000Z
 SUMMARY:Akhand Keertan Smaagam at Salt Lake City
@@ -336,7 +385,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcwNQ==
 END:VEVENT
 BEGIN:VEVENT
 UID:4694@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270617T064500Z
 DTEND:20270621T064500Z
 SUMMARY:Akhand Keertan Smaagam at Various Locations in Fresno
@@ -362,8 +411,34 @@ DESCRIPTION:June 16 to 20, 2027 &ndash; Fresno Akhand Kirtan Smaagam\n\nIn
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDY5NA==
 END:VEVENT
 BEGIN:VEVENT
+UID:4727@akj.org
+DTSTAMP:20261226T062855Z
+DTSTART:20270623T020000Z
+DTEND:20270627T030000Z
+SUMMARY:Annual Akhand Keertan Smaagam at Chapeltown Gurdwara
+LOCATION:Chapeltown Gurdwara  192 Chapeltown Rd  Leeds LS7 4HZ\, Leeds (Wes
+ t Yorkshire)
+DESCRIPTION:Details to follow...\n\nContact Bhai Kulwinder @ +44 7576 27855
+ 2 for more details.\n\nLocal start: 2027-06-23 03:00 AM Europe/London
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyNw==
+END:VEVENT
+BEGIN:VEVENT
+UID:4728@akj.org
+DTSTAMP:20261226T062855Z
+DTSTART:20270726T020000Z
+DTEND:20270731T030000Z
+SUMMARY:Annual Akhand Keertan Smaagam at Gurdwara Sri Guru Singh Sabha Birm
+ ingham
+LOCATION:Gurdwara Sri Guru Singh Sabha Birmingham  400 Aldridge Rd  Birming
+ ham B44 8BH\, Birmingham (West Midlands)
+DESCRIPTION:Details to follow...\n\nContact Bhai Bhupinder Singh @ +44 7725
+  973836 for more details.\n\nLocal start: 2027-07-26 03:00 AM Europe/Lond
+ on
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyOA==
+END:VEVENT
+BEGIN:VEVENT
 UID:4655@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20270730T070000Z
 DTEND:20270808T090000Z
 SUMMARY:Akhand Keertan Smaagam at Various Gurdwaray in New York
@@ -372,8 +447,33 @@ DESCRIPTION:Local start: 2027-07-30 03:00 AM America/New_York
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDY1NQ==
 END:VEVENT
 BEGIN:VEVENT
+UID:4729@akj.org
+DTSTAMP:20261226T062855Z
+DTSTART:20270924T020000Z
+DTEND:20270926T030000Z
+SUMMARY:Sree Akhand Paatth Saaheb at Gurdwara Sri Guru Singh Sabha Birmingh
+ am
+LOCATION:Gurdwara Sri Guru Singh Sabha Birmingham  400 Aldridge Rd  Birming
+ ham B44 8BH\, Birmingham (West Midlands)
+DESCRIPTION:Contact Bhai Bhupinder Singh @ +44 7725 973836 for more details
+ .\n\nLocal start: 2027-09-24 03:00 AM Europe/London
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyOQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:4730@akj.org
+DTSTAMP:20261226T062855Z
+DTSTART:20271025T020000Z
+DTEND:20271030T030000Z
+SUMMARY:Annual Akhand Keertan Smaagam at Gurdwara Dukh Niwaran Sahib
+LOCATION:Gurdwara Dukh Niwaran Sahib  1 Bayton Rd  Exhall  Coventry CV7 9EL
+ \, Coventry (West Midlands)
+DESCRIPTION:Details to follow...\n\nContact +44 7460 94952 for more details
+ .\n\nLocal start: 2027-10-25 03:00 AM Europe/London
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDczMA==
+END:VEVENT
+BEGIN:VEVENT
 UID:4712@akj.org
-DTSTAMP:20261224T063048Z
+DTSTAMP:20261226T062855Z
 DTSTART:20271106T230000Z
 DTEND:20271107T080000Z
 SUMMARY:Raensabaayee Keertan at Gurdwara Ontario Khalsa Darbar Dixie Road (
@@ -381,5 +481,30 @@ SUMMARY:Raensabaayee Keertan at Gurdwara Ontario Khalsa Darbar Dixie Road (
 LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
 DESCRIPTION:Local start: 2027-11-06 07:00 PM America/Toronto
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcxMg==
+END:VEVENT
+BEGIN:VEVENT
+UID:4731@akj.org
+DTSTAMP:20261226T062855Z
+DTSTART:20271120T190000Z
+DTEND:20271121T040000Z
+SUMMARY:Raensabaayee Keertan at Gurdwara Guru Nanak Nishkam Sewak Jatha
+LOCATION:Gurdwara Guru Nanak Nishkam Sewak Jatha  142 Martindale Rd  Hounsl
+ ow TW4 7HQ\, Hounslow (Greater London)
+DESCRIPTION:Contact Bhai Jasprit Singh @ +44 7786 911533 or Bhai Maninder S
+ ingh @ +44 7956 877333 for more details.\n\nLocal start: 2027-11-20 07:00
+  PM Europe/London
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDczMQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:4732@akj.org
+DTSTAMP:20261226T062855Z
+DTSTART:20271204T190000Z
+DTEND:20271205T040000Z
+SUMMARY:Raensabaayee Keertan at Guru Gobind Singh Gurdwara Bradford
+LOCATION:Guru Gobind Singh Gurdwara Bradford  Leeds Road  Bradford BD3 9JN\
+ , Bradford (West Yorkshire)
+DESCRIPTION:Contact Bhai Kulwinder Singh @ +44 7576 278552 for more details
+ .\n\nLocal start: 2027-12-04 07:00 PM Europe/London
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDczMg==
 END:VEVENT
 END:VCALENDAR
