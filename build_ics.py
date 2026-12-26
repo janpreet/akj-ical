@@ -27,6 +27,9 @@ def _get(data=None):
         PROGRAMS_URL, data=data, headers={"User-Agent": USER_AGENT}
     )
     with urllib.request.urlopen(req, timeout=60) as resp:
+        print(f"{req.get_method()} {resp.status} {resp.geturl()} "
+              f"server={resp.headers.get('Server')} "
+              f"type={resp.headers.get('Content-Type')}")
         return resp.read().decode("utf-8", errors="replace")
 
 
@@ -233,6 +236,7 @@ def main():
             "refusing to write. akj.org may have blocked or changed the page.",
             file=sys.stderr,
         )
+        print(f"listing response starts: {html[:500]!r}", file=sys.stderr)
         return 2
 
     with open(args.output, "w", encoding="utf-8", newline="") as handle:
