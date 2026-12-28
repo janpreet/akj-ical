@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:4647@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20261220T080000Z
 DTEND:20261227T090000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Various Gurudwara Saahebs Across t
@@ -37,7 +37,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDY0Nw==
 END:VEVENT
 BEGIN:VEVENT
 UID:4691@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20261223T000000Z
 DTEND:20261228T000000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Gurdwara Joitysaroop Sahib\,
@@ -50,40 +50,19 @@ DESCRIPTION:23 to 25 Dec 2026:Sri Akhand Paath Sahib\n\n\n\n26 Dec 2026 Mor
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDY5MQ==
 END:VEVENT
 BEGIN:VEVENT
-UID:4529@akj.org
-DTSTAMP:20261227T062836Z
-DTSTART:20261226T080000Z
-DTEND:20261226T140000Z
-SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
-  Dixie Road (Hall 5)
-LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
-DESCRIPTION:Local start: 2026-12-26 03:00 AM America/Toronto
-URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDUyOQ==
-END:VEVENT
-BEGIN:VEVENT
-UID:4721@akj.org
-DTSTAMP:20261227T062836Z
-DTSTART:20261227T030000Z
-DTEND:20261227T234500Z
-SUMMARY:Raensabaayee Keertan at Gurdwara Sahib Walnut
-LOCATION:20001 E Walnut Dr S  Walnut  CA 91789\, Los Angeles (CA)
-DESCRIPTION:Local start: 2026-12-26 07:00 PM America/Los_Angeles
-URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyMQ==
-END:VEVENT
-BEGIN:VEVENT
 UID:4582@akj.org
-DTSTAMP:20261227T062836Z
-DTSTART:20261230T100000Z
-DTEND:20270101T150000Z
+DTSTAMP:20261228T064042Z
+DTSTART:20261229T100000Z
+DTEND:20261231T150000Z
 SUMMARY:Sree Akhand Paatth Saaheb at Toronto Sikh Education Center
 LOCATION:13230 Centerville Creek Road  Caledon\, Toronto (ON)
-DESCRIPTION:Benti Karta: Bhai Jasdeep Singh Jee\n\nLocal start: 2026-12-30 
- 05:00 AM America/Toronto
+DESCRIPTION:Seva by: Bhai Jasdeep Singh Jee\n\nLocal start: 2026-12-29 05:0
+ 0 AM America/Toronto
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDU4Mg==
 END:VEVENT
 BEGIN:VEVENT
 UID:4704@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20261231T120000Z
 DTEND:20270103T120000Z
 SUMMARY:Akhand Keertan Smaagam at Manteca
@@ -93,8 +72,18 @@ DESCRIPTION:Bhai Juzhar Singh\n\n209-699-0376\n\nLocal start: 2026-12-31 04
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcwNA==
 END:VEVENT
 BEGIN:VEVENT
+UID:4798@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270101T000000Z
+DTEND:20270101T060000Z
+SUMMARY:Akhand Keertan at 13230 Centreville creek\, Caledon
+LOCATION:13230 Centreville creek  Caledon\, Toronto (ON)
+DESCRIPTION:Local start: 2026-12-31 07:00 PM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc5OA==
+END:VEVENT
+BEGIN:VEVENT
 UID:4702@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270101T000000Z
 DTEND:20270101T053000Z
 SUMMARY:Akhand Keertan at Residence Bhai Damanjit Singh Jee
@@ -104,7 +93,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcwMg==
 END:VEVENT
 BEGIN:VEVENT
 UID:4693@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270101T203000Z
 DTEND:20270105T233000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Gurudwara Sri Guru Singh Sabha\, M
@@ -116,18 +105,19 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDY5Mw==
 END:VEVENT
 BEGIN:VEVENT
 UID:4528@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270102T080000Z
 DTEND:20270102T140000Z
 SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
   Dixie Road (Hall 5)
 LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
-DESCRIPTION:Local start: 2027-01-02 03:00 AM America/Toronto
+DESCRIPTION:From: Bhai Ajit Singh Jee &amp; Bibi Bhupinder Kaur Jee Amrtsar
+ \n\nLocal start: 2027-01-02 03:00 AM America/Toronto
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDUyOA==
 END:VEVENT
 BEGIN:VEVENT
 UID:4689@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270102T110000Z
 DTEND:20270102T160000Z
 SUMMARY:Sree Sehaj Paatth Saaheb and Akhand Keertan at Residence of Bhai Ja
@@ -138,18 +128,19 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDY4OQ==
 END:VEVENT
 BEGIN:VEVENT
 UID:4527@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270109T080000Z
 DTEND:20270109T140000Z
 SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
   Dixie Road (Hall 5)
 LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
-DESCRIPTION:Local start: 2027-01-09 03:00 AM America/Toronto
+DESCRIPTION:Seva by: Bhai Sandeep Singh Jee\n\nLocal start: 2027-01-09 03:0
+ 0 AM America/Toronto
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDUyNw==
 END:VEVENT
 BEGIN:VEVENT
 UID:4692@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270110T000000Z
 DTEND:20270110T060000Z
 SUMMARY:Raensabaayee Keertan at Gurdwara Sahib Sikh Cultural Society
@@ -159,7 +150,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDY5Mg==
 END:VEVENT
 BEGIN:VEVENT
 UID:4526@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270116T080000Z
 DTEND:20270116T140000Z
 SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
@@ -170,7 +161,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDUyNg==
 END:VEVENT
 BEGIN:VEVENT
 UID:4709@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270117T000000Z
 DTEND:20270117T080000Z
 SUMMARY:Raensabaayee Keertan at Gurdwara Ontario Khalsa Darbar Dixie Road (
@@ -181,7 +172,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcwOQ==
 END:VEVENT
 BEGIN:VEVENT
 UID:4525@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270123T080000Z
 DTEND:20270123T140000Z
 SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
@@ -192,7 +183,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDUyNQ==
 END:VEVENT
 BEGIN:VEVENT
 UID:4716@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270127T133000Z
 DTEND:20270130T223000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Guru Teg Bahadur Nagar\, Mumbai
@@ -203,7 +194,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcxNg==
 END:VEVENT
 BEGIN:VEVENT
 UID:4524@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270130T080000Z
 DTEND:20270130T140000Z
 SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
@@ -214,7 +205,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDUyNA==
 END:VEVENT
 BEGIN:VEVENT
 UID:4722@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270130T190000Z
 DTEND:20270131T040000Z
 SUMMARY:Raensabaayee Keertan at Siri Guru Singh Sabha Gurdwara Nottingham
@@ -226,7 +217,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyMg==
 END:VEVENT
 BEGIN:VEVENT
 UID:4523@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270206T080000Z
 DTEND:20270206T140000Z
 SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
@@ -236,8 +227,41 @@ DESCRIPTION:Local start: 2027-02-06 03:00 AM America/Toronto
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDUyMw==
 END:VEVENT
 BEGIN:VEVENT
+UID:4786@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270213T080000Z
+DTEND:20270213T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-02-13 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc4Ng==
+END:VEVENT
+BEGIN:VEVENT
+UID:4789@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270214T000000Z
+DTEND:20270214T080000Z
+SUMMARY:Raensabaayee Keertan at Gurdwara Ontario Khalsa Darbar Dixie Road (
+ Hall 2\, 3\, 4)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-02-13 07:00 PM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc4OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:4785@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270220T080000Z
+DTEND:20270220T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-02-20 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc4NQ==
+END:VEVENT
+BEGIN:VEVENT
 UID:4708@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270220T080000Z
 DTEND:20270220T140000Z
 SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
@@ -248,8 +272,18 @@ DESCRIPTION:Seva by: Bhai Talwinder Singh Jee\n\nLocal start: 2027-02-20 03
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcwOA==
 END:VEVENT
 BEGIN:VEVENT
+UID:4719@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270220T133000Z
+DTEND:20270220T223000Z
+SUMMARY:Raensabaayee Keertan at Gurudwara Singh Sabha\, Main Bazar\, Mansa
+LOCATION:Gurudwara Singh Sabha  Main Bazar  Mansa\, Mansa (PB)
+DESCRIPTION:Local start: 2027-02-20 07:00 PM Asia/Kolkata
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcxOQ==
+END:VEVENT
+BEGIN:VEVENT
 UID:4723@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270220T190000Z
 DTEND:20270221T040000Z
 SUMMARY:Raensabaayee Keertan at Gurdwara Bebe Nanaki Ji
@@ -260,18 +294,19 @@ DESCRIPTION:Contact BhaiJaskeerat Singh @ +44 7722 732544for more details.\
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyMw==
 END:VEVENT
 BEGIN:VEVENT
-UID:4719@akj.org
-DTSTAMP:20261227T062836Z
-DTSTART:20270220T133000Z
-DTEND:20270220T223000Z
-SUMMARY:Raensabaayee Keertan at Gurudwara Singh Sabha\, Main Bazar\, Mansa
-LOCATION:Gurudwara Singh Sabha  Main Bazar  Mansa\, Mansa (PB)
-DESCRIPTION:Local start: 2027-02-20 07:00 PM Asia/Kolkata
-URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcxOQ==
+UID:4784@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270227T080000Z
+DTEND:20270227T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-02-27 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc4NA==
 END:VEVENT
 BEGIN:VEVENT
 UID:4720@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270305T013000Z
 DTEND:20270306T223000Z
 SUMMARY:Akhand Keertan Smaagam at Gurudwara Sri Paonta Sahib
@@ -280,8 +315,52 @@ DESCRIPTION:Local start: 2027-03-05 07:00 AM Asia/Kolkata
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyMA==
 END:VEVENT
 BEGIN:VEVENT
+UID:4783@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270306T080000Z
+DTEND:20270306T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-03-06 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc4Mw==
+END:VEVENT
+BEGIN:VEVENT
+UID:4782@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270313T080000Z
+DTEND:20270313T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-03-13 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc4Mg==
+END:VEVENT
+BEGIN:VEVENT
+UID:4787@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270313T220000Z
+DTEND:20270314T020000Z
+SUMMARY:Akhand Keertan at Gurdwara Dashmesh Darbar
+LOCATION:4555 Ebenezer Rd  Brampton\, Toronto (ON)
+DESCRIPTION:Dr. Maheshinder Singh Jee &amp; Family\n\nLocal start: 2027-03-
+ 13 05:00 PM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc4Nw==
+END:VEVENT
+BEGIN:VEVENT
+UID:4781@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270320T070000Z
+DTEND:20270320T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-03-20 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc4MQ==
+END:VEVENT
+BEGIN:VEVENT
 UID:4724@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270322T030000Z
 DTEND:20270329T030000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Sri Guru Singh Sabha Gurdwara
@@ -293,7 +372,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyNA==
 END:VEVENT
 BEGIN:VEVENT
 UID:4713@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270323T133000Z
 DTEND:20270327T223000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Various Gurwara Sahib in Moga
@@ -303,8 +382,29 @@ DESCRIPTION:Detail to follow...\n\nLocal start: 2027-03-23 07:00 PM Asia/Ko
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcxMw==
 END:VEVENT
 BEGIN:VEVENT
+UID:4780@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270327T070000Z
+DTEND:20270327T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-03-27 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc4MA==
+END:VEVENT
+BEGIN:VEVENT
+UID:4790@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270327T210000Z
+DTEND:20270328T070000Z
+SUMMARY:Akhand Keertan at Gurdwara Dashmesh Darbar
+LOCATION:4555 Ebenezer Rd  Brampton\, Toronto (ON)
+DESCRIPTION:Local start: 2027-03-27 05:00 PM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc5MA==
+END:VEVENT
+BEGIN:VEVENT
 UID:4725@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270401T020000Z
 DTEND:20270404T030000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Guru Nanak Gurdwara Camberley
@@ -315,8 +415,41 @@ DESCRIPTION:Details to follow...\n\nContact Bhai Ishver Singh @ +44 7562 61
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyNQ==
 END:VEVENT
 BEGIN:VEVENT
+UID:4779@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270403T070000Z
+DTEND:20270403T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-04-03 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc3OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:4778@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270410T070000Z
+DTEND:20270410T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-04-10 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc3OA==
+END:VEVENT
+BEGIN:VEVENT
+UID:4777@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270417T070000Z
+DTEND:20270417T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-04-17 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc3Nw==
+END:VEVENT
+BEGIN:VEVENT
 UID:4710@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270417T230000Z
 DTEND:20270418T070000Z
 SUMMARY:Raensabaayee Keertan at Gurdwara Ontario Khalsa Darbar Dixie Road (
@@ -326,8 +459,19 @@ DESCRIPTION:Local start: 2027-04-17 07:00 PM America/Toronto
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcxMA==
 END:VEVENT
 BEGIN:VEVENT
+UID:4776@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270424T070000Z
+DTEND:20270424T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-04-24 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc3Ng==
+END:VEVENT
+BEGIN:VEVENT
 UID:4707@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270424T140000Z
 DTEND:20270425T220000Z
 SUMMARY:Miscellaneous at 13230 Centreville Creek Rd\, Caledon\, ON
@@ -341,7 +485,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcwNw==
 END:VEVENT
 BEGIN:VEVENT
 UID:4726@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270429T020000Z
 DTEND:20270502T030000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Gurdwara Sahib
@@ -352,8 +496,52 @@ DESCRIPTION:Details to follow...\n\nContact Bhai Randhir Singh @ +44 7890 4
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyNg==
 END:VEVENT
 BEGIN:VEVENT
+UID:4775@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270501T070000Z
+DTEND:20270501T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-05-01 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc3NQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:4774@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270508T070000Z
+DTEND:20270508T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-05-08 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc3NA==
+END:VEVENT
+BEGIN:VEVENT
+UID:4773@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270515T070000Z
+DTEND:20270515T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-05-15 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc3Mw==
+END:VEVENT
+BEGIN:VEVENT
+UID:4772@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270522T070000Z
+DTEND:20270522T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-05-22 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc3Mg==
+END:VEVENT
+BEGIN:VEVENT
 UID:4711@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270522T230000Z
 DTEND:20270523T070000Z
 SUMMARY:Raensabaayee Keertan at Gurdwara Ontario Khalsa Darbar Dixie Road (
@@ -363,8 +551,19 @@ DESCRIPTION:Local start: 2027-05-22 07:00 PM America/Toronto
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcxMQ==
 END:VEVENT
 BEGIN:VEVENT
+UID:4771@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270529T070000Z
+DTEND:20270529T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-05-29 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc3MQ==
+END:VEVENT
+BEGIN:VEVENT
 UID:4631@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270602T080000Z
 DTEND:20270606T080000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Various Gurdwaras
@@ -373,8 +572,29 @@ DESCRIPTION:Local start: 2027-06-02 04:00 AM America/Detroit
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDYzMQ==
 END:VEVENT
 BEGIN:VEVENT
+UID:4770@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270605T070000Z
+DTEND:20270605T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-06-05 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc3MA==
+END:VEVENT
+BEGIN:VEVENT
+UID:4791@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270605T230000Z
+DTEND:20270606T051500Z
+SUMMARY:Raensabaayee Keertan at Bhai Jaswant Singh Khalra Khalsa School
+LOCATION:255 Queen St East  Brampton\, Toronto (ON)
+DESCRIPTION:Local start: 2027-06-05 07:00 PM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc5MQ==
+END:VEVENT
+BEGIN:VEVENT
 UID:4705@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270611T120000Z
 DTEND:20270613T100000Z
 SUMMARY:Akhand Keertan Smaagam at Salt Lake City
@@ -384,8 +604,19 @@ DESCRIPTION:Bhai Amarjit Singh Ji\n\n(801)-810-4141\n\nLocal start: 2027-06
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcwNQ==
 END:VEVENT
 BEGIN:VEVENT
+UID:4769@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270612T070000Z
+DTEND:20270612T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-06-12 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc2OQ==
+END:VEVENT
+BEGIN:VEVENT
 UID:4694@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270617T064500Z
 DTEND:20270621T064500Z
 SUMMARY:Akhand Keertan Smaagam at Various Locations in Fresno
@@ -411,8 +642,19 @@ DESCRIPTION:June 16 to 20, 2027 &ndash; Fresno Akhand Kirtan Smaagam\n\nIn
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDY5NA==
 END:VEVENT
 BEGIN:VEVENT
+UID:4768@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270619T070000Z
+DTEND:20270619T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-06-19 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc2OA==
+END:VEVENT
+BEGIN:VEVENT
 UID:4727@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270623T020000Z
 DTEND:20270627T030000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Chapeltown Gurdwara
@@ -423,8 +665,74 @@ DESCRIPTION:Details to follow...\n\nContact Bhai Kulwinder @ +44 7576 27855
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyNw==
 END:VEVENT
 BEGIN:VEVENT
+UID:4792@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270625T090000Z
+DTEND:20270704T070000Z
+SUMMARY:Annual Akhand Keertan Smaagam at Various Gurudwara Saahebs Across t
+ he GTA
+LOCATION:Toronto (ON)
+DESCRIPTION:Local start: 2027-06-25 05:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc5Mg==
+END:VEVENT
+BEGIN:VEVENT
+UID:4767@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270626T070000Z
+DTEND:20270626T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-06-26 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc2Nw==
+END:VEVENT
+BEGIN:VEVENT
+UID:4766@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270703T070000Z
+DTEND:20270703T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-07-03 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc2Ng==
+END:VEVENT
+BEGIN:VEVENT
+UID:4765@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270710T070000Z
+DTEND:20270710T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-07-10 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc2NQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:4764@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270717T070000Z
+DTEND:20270717T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-07-17 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc2NA==
+END:VEVENT
+BEGIN:VEVENT
+UID:4763@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270724T070000Z
+DTEND:20270724T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-07-24 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc2Mw==
+END:VEVENT
+BEGIN:VEVENT
 UID:4728@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270726T020000Z
 DTEND:20270731T030000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Gurdwara Sri Guru Singh Sabha Birm
@@ -438,7 +746,7 @@ URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyOA==
 END:VEVENT
 BEGIN:VEVENT
 UID:4655@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270730T070000Z
 DTEND:20270808T090000Z
 SUMMARY:Akhand Keertan Smaagam at Various Gurdwaray in New York
@@ -447,8 +755,106 @@ DESCRIPTION:Local start: 2027-07-30 03:00 AM America/New_York
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDY1NQ==
 END:VEVENT
 BEGIN:VEVENT
+UID:4762@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270731T070000Z
+DTEND:20270731T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-07-31 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc2Mg==
+END:VEVENT
+BEGIN:VEVENT
+UID:4761@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270807T070000Z
+DTEND:20270807T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-08-07 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc2MQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:4760@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270814T070000Z
+DTEND:20270814T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-08-14 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc2MA==
+END:VEVENT
+BEGIN:VEVENT
+UID:4759@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270821T070000Z
+DTEND:20270821T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-08-21 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc1OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:4758@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270828T070000Z
+DTEND:20270828T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-08-28 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc1OA==
+END:VEVENT
+BEGIN:VEVENT
+UID:4757@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270904T070000Z
+DTEND:20270904T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-09-04 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc1Nw==
+END:VEVENT
+BEGIN:VEVENT
+UID:4793@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270904T230000Z
+DTEND:20270905T053000Z
+SUMMARY:Raensabaayee Keertan at Bhai Jaswant Singh Khalra Khalsa School
+LOCATION:255 Queen Street East  Brampton\, Toronto (ON)
+DESCRIPTION:Local start: 2027-09-04 07:00 PM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc5Mw==
+END:VEVENT
+BEGIN:VEVENT
+UID:4756@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270911T070000Z
+DTEND:20270911T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-09-11 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc1Ng==
+END:VEVENT
+BEGIN:VEVENT
+UID:4755@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270918T070000Z
+DTEND:20270918T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-09-18 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc1NQ==
+END:VEVENT
+BEGIN:VEVENT
 UID:4729@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20270924T020000Z
 DTEND:20270926T030000Z
 SUMMARY:Sree Akhand Paatth Saaheb at Gurdwara Sri Guru Singh Sabha Birmingh
@@ -460,8 +866,73 @@ DESCRIPTION:Contact Bhai Bhupinder Singh @ +44 7725 973836 for more details
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcyOQ==
 END:VEVENT
 BEGIN:VEVENT
+UID:4754@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20270925T070000Z
+DTEND:20270925T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-09-25 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc1NA==
+END:VEVENT
+BEGIN:VEVENT
+UID:4753@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271002T070000Z
+DTEND:20271002T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-10-02 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc1Mw==
+END:VEVENT
+BEGIN:VEVENT
+UID:4752@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271009T070000Z
+DTEND:20271009T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-10-09 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc1Mg==
+END:VEVENT
+BEGIN:VEVENT
+UID:4794@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271010T000000Z
+DTEND:20271010T053000Z
+SUMMARY:Raensabaayee Keertan at Sri Guru Singh Sabha Malton
+LOCATION:728O Airport Road  Mississauga  ON\, Toronto (ON)
+DESCRIPTION:Local start: 2027-10-09 08:00 PM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc5NA==
+END:VEVENT
+BEGIN:VEVENT
+UID:4751@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271016T070000Z
+DTEND:20271016T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-10-16 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc1MQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:4750@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271023T070000Z
+DTEND:20271023T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-10-23 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc1MA==
+END:VEVENT
+BEGIN:VEVENT
 UID:4730@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20271025T020000Z
 DTEND:20271030T030000Z
 SUMMARY:Annual Akhand Keertan Smaagam at Gurdwara Dukh Niwaran Sahib
@@ -472,8 +943,51 @@ DESCRIPTION:Details to follow...\n\nContact +44 7460 94952 for more details
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDczMA==
 END:VEVENT
 BEGIN:VEVENT
+UID:4749@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271030T070000Z
+DTEND:20271030T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-10-30 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:4788@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271030T223000Z
+DTEND:20271031T080000Z
+SUMMARY:Akhand Keertan Smaagam at London
+LOCATION:Toronto (ON)
+DESCRIPTION:Local start: 2027-10-30 06:30 PM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc4OA==
+END:VEVENT
+BEGIN:VEVENT
+UID:4797@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271103T070000Z
+DTEND:20271107T080000Z
+SUMMARY:Annual Akhand Keertan Smaagam at Various locations across Boston Ar
+ ea
+LOCATION:Boston (MA)
+DESCRIPTION:Local start: 2027-11-03 03:00 AM America/New_York
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc5Nw==
+END:VEVENT
+BEGIN:VEVENT
+UID:4748@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271106T070000Z
+DTEND:20271106T130000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-11-06 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc0OA==
+END:VEVENT
+BEGIN:VEVENT
 UID:4712@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20271106T230000Z
 DTEND:20271107T080000Z
 SUMMARY:Raensabaayee Keertan at Gurdwara Ontario Khalsa Darbar Dixie Road (
@@ -483,8 +997,30 @@ DESCRIPTION:Local start: 2027-11-06 07:00 PM America/Toronto
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDcxMg==
 END:VEVENT
 BEGIN:VEVENT
+UID:4747@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271113T080000Z
+DTEND:20271113T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-11-13 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc0Nw==
+END:VEVENT
+BEGIN:VEVENT
+UID:4746@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271120T080000Z
+DTEND:20271120T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-11-20 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc0Ng==
+END:VEVENT
+BEGIN:VEVENT
 UID:4731@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20271120T190000Z
 DTEND:20271121T040000Z
 SUMMARY:Raensabaayee Keertan at Gurdwara Guru Nanak Nishkam Sewak Jatha
@@ -496,8 +1032,40 @@ DESCRIPTION:Contact Bhai Jasprit Singh @ +44 7786 911533 or Bhai Maninder S
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDczMQ==
 END:VEVENT
 BEGIN:VEVENT
+UID:4745@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271127T080000Z
+DTEND:20271127T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-11-27 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc0NQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:4733@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271204T000000Z
+DTEND:20271205T080000Z
+SUMMARY:Akhand Keertan Smaagam at Kitchener
+LOCATION:Toronto (ON)
+DESCRIPTION:Local start: 2027-12-03 07:00 PM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDczMw==
+END:VEVENT
+BEGIN:VEVENT
+UID:4744@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271204T080000Z
+DTEND:20271204T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-12-04 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc0NA==
+END:VEVENT
+BEGIN:VEVENT
 UID:4732@akj.org
-DTSTAMP:20261227T062836Z
+DTSTAMP:20261228T064042Z
 DTSTART:20271204T190000Z
 DTEND:20271205T040000Z
 SUMMARY:Raensabaayee Keertan at Guru Gobind Singh Gurdwara Bradford
@@ -506,5 +1074,136 @@ LOCATION:Guru Gobind Singh Gurdwara Bradford  Leeds Road  Bradford BD3 9JN\
 DESCRIPTION:Contact Bhai Kulwinder Singh @ +44 7576 278552 for more details
  .\n\nLocal start: 2027-12-04 07:00 PM Europe/London
 URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDczMg==
+END:VEVENT
+BEGIN:VEVENT
+UID:4743@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271211T080000Z
+DTEND:20271211T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-12-11 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc0Mw==
+END:VEVENT
+BEGIN:VEVENT
+UID:4742@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271218T080000Z
+DTEND:20271218T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-12-18 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc0Mg==
+END:VEVENT
+BEGIN:VEVENT
+UID:4795@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271219T080000Z
+DTEND:20271226T090000Z
+SUMMARY:Annual Akhand Keertan Smaagam at Various Gurudwara Saahebs Across t
+ he GTA
+LOCATION:Toronto (ON)
+DESCRIPTION:Local start: 2027-12-19 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc5NQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:4741@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20271225T080000Z
+DTEND:20271225T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2027-12-25 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc0MQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:4796@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20280101T010000Z
+DTEND:20280101T080000Z
+SUMMARY:Raensabaayee Keertan at Toronto Sikh Education Centre
+LOCATION:13230 Centreville Creek  Caledon\, Toronto (ON)
+DESCRIPTION:Local start: 2027-12-31 08:00 PM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc5Ng==
+END:VEVENT
+BEGIN:VEVENT
+UID:4740@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20280101T080000Z
+DTEND:20280101T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2028-01-01 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDc0MA==
+END:VEVENT
+BEGIN:VEVENT
+UID:4739@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20280108T080000Z
+DTEND:20280108T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2028-01-08 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDczOQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:4738@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20280115T080000Z
+DTEND:20280115T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2028-01-15 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDczOA==
+END:VEVENT
+BEGIN:VEVENT
+UID:4737@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20280122T080000Z
+DTEND:20280122T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2028-01-22 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDczNw==
+END:VEVENT
+BEGIN:VEVENT
+UID:4736@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20280129T080000Z
+DTEND:20280129T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2028-01-29 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDczNg==
+END:VEVENT
+BEGIN:VEVENT
+UID:4735@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20280205T080000Z
+DTEND:20280205T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2028-02-05 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDczNQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:4734@akj.org
+DTSTAMP:20261228T064042Z
+DTSTART:20280212T080000Z
+DTEND:20280212T140000Z
+SUMMARY:Simran and Aasaa Dee Vaar Keertan at Gurdwara Ontario Khalsa Darbar
+  Dixie Road (Hall 5)
+LOCATION:7080 Dixie Rd  Mississauga  ON L5S 1B7\, Toronto (ON)
+DESCRIPTION:Local start: 2028-02-12 03:00 AM America/Toronto
+URL;VALUE=URI:https://www.akj.org/programdetail.php?q=NDczNA==
 END:VEVENT
 END:VCALENDAR
